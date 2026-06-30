@@ -1,0 +1,285 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: black;
+    margin: 0;
+    color: aliceblue;
+    overflow: hidden;
+}
+
+.main {
+    display: flex;
+    height: 100vh;
+    padding: 0.5rem;
+}
+
+.main_panel {
+    background-color: #1a1a1a;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    padding: 1rem;
+}
+
+.sidebar {
+    background-color: #121212;
+    width: 340px;
+    border-radius: 1rem;
+    
+
+}
+
+.music_panel {
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 73px;
+    display: flex;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.nav{
+    display: flex;
+    margin: 10px;
+flex-direction: column;
+align-items:flex-start;
+background-color: #1a1a1a;
+border-radius: 16px ;
+height: 100px;
+justify-content: center;
+padding: 0.5rem .75rem ;
+}
+.nav_option{
+    line-height: 2.5rem;
+    opacity:0.7;
+
+}
+.nav_option i{
+    font-size: 1.25rem;
+}
+.nav_option a{
+    font-size: 1rem;
+    margin-left:1rem ;
+}
+.nav_option:hover{
+    opacity:1;
+
+}
+.libaray{
+    height: 100%;
+    background-color: #1a1a1a;
+    border-radius: 1rem;
+    margin: 10px;
+}
+.option{
+    border-radius: 2px;
+    display: flex;
+    margin: 10px;
+/* background-color:#393737; */
+border-radius: 16px ;
+align-items: center;
+padding: 0.5rem .75rem ;
+}
+
+.option img{
+height: 1.5rem;
+width: 1.5rem;
+}
+.option a{
+    font-size: 1rem;
+    margin-left:1rem ;
+    flex:1;
+}
+.add{
+    padding-right: 1rem;
+}
+.option a{
+    opacity: .7;
+}
+.option .add{
+    opacity: .7;
+}
+.option .arrow{
+    opacity: .7;
+}
+.option img{
+    opacity: .7;
+}
+.option a:hover{
+    opacity: 1;
+}
+.option .add:hover{
+    opacity: 1;
+}
+.option .arrow:hover{
+    opacity: 1;
+}
+.option img:hover{
+    opacity: 1;
+}
+.box{
+padding: 1rem .75rem ;
+}
+.box1{
+    background-color:#232323;
+    border-radius: 16px ;
+    height: 8rem;
+    justify-content: center;
+    padding:  .75rem 1rem;
+    margin: 0.75rem 0 1.75rem 0;
+}
+.box2{
+    background-color: #232323;
+    border-radius: 16px ;
+    height: 8rem;
+    justify-content: center;
+    padding:  .75rem 1rem;
+    margin: 0.75rem 0 1.75rem 0;
+
+
+}
+.box1-p1{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+.box1-p2{
+    font-size: 0.7rem;
+    opacity: 0.7;
+    margin-bottom: 1rem;
+}
+.box2-p1{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+.box2-p2{
+    font-size: 0.7rem;
+    opacity: 0.7;
+    margin-bottom: 1rem;
+}
+.badge{
+    background-color: #fff;
+    border:none;
+    border-radius: 100px;
+    font-weight:700;
+    margin-top: 0.5rem;
+    color:black;
+    height: 2rem;
+    width: fit-content;
+    padding: 0.25rem 1rem;
+
+}
+.sticky-navbar{
+    z-index: 1;
+    position:sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 1rem 0;
+    background-color: #1a1a1a;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.card {
+    background-color: #232323;
+    width: 180px;
+    border-radius: 1rem;
+    padding: 1rem;
+    box-sizing: border-box;
+    color: aliceblue;
+
+}
+
+.card img {
+    width: 100%;
+    border-radius: 0.75rem;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.card-title {
+    margin: 0 0 0.25rem;
+    font-weight: 700;
+}
+
+.card-info {
+    margin: 0;
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+@media(max-width:1000px){
+    .hide{
+        display: none;
+    }
+}
+.footer{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    .line{
+        width: 90%;
+        height: 30%;
+        border-top:1px solid white ;
+        opacity: 0.4;
+}
+.playing{
+    width: 30%;
+}
+.control-player{
+    flex :1;
+}
+.control-player{
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    margin: 1rem;
+}
+.control-player i{
+    margin: 0.5rem;
+    size: 2rem;
+}
+.play-control{
+    position: fixed;
+    bottom: 0.85rem;
+}
+.play-control input{
+    width: 250px;
+appearance:none;
+background-color: transparent;
+cursor: pointer;
+}
+.controls{
+width: 410px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.controls img{
+    height: 2rem;
+    margin: 2px;
+
+}
+.play-control input::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: .2rem;
+}
+.play-control input::-webkit-slider-thumb{
+    appearance: none;
+    height:16px;
+    width: 16px;
+    background-color: #1bd760;
+    border-radius: 50%;
+    margin-top: -7px;
+}
